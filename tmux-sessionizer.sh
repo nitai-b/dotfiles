@@ -5,12 +5,9 @@ if [[ $# -eq 1 ]]; then
 else
   paths=(
     ~/projects/
-    ~/projects/npictt/
     ~/projects/enquiretech/
-    ~/projects/ixm/
     ~/projects/personal/
     ~/projects/buildFromSource/
-    ~/projects/clients/
   )
 
   selected=$(find "${paths[@]}" -mindepth 1 -maxdepth 1 -type d | fzf)

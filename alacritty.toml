@@ -2,7 +2,7 @@
 [window]
 decorations = "None"  # Removes title bar and borders
 padding = { x = 0, y = 0 }
-startup_mode = "Fullscreen"
+startup_mode = "Maximized"
 
 # Optional: Set initial window size
 dimensions = { columns = 120, lines = 30 }
